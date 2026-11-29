@@ -1,0 +1,1104 @@
+{
+  "accessUrl": "https://data.icos-cp.eu/objects/Zwy3Vk45XdhwcM2gGmo2QuPw",
+  "coverageGeo": {
+    "geometry": {
+      "coordinates": [[[-180.0, -90.0], [-180.0, 90.0], [180.0, 90.0], [180.0, -90.0], [-180.0, -90.0]]],
+      "type": "Polygon"
+    },
+    "properties": {
+      "label": "Global lat/lon box"
+    },
+    "type": "Feature"
+  },
+  "doi": "10.18160/GCP-2026",
+  "fileName": "National_Fossil_Carbon_Emissions_2026_v0.1.xlsx",
+  "hash": "Zwy3Vk45XdhwcM2gGmo2QuPwrfIivtmLGXilCkdBvHk",
+  "latestVersion": "https://meta.icos-cp.eu/objects/Zwy3Vk45XdhwcM2gGmo2QuPw",
+  "parentCollections": [{
+    "comments": [],
+    "label": "Data supplement to the Global Carbon Budget 2026",
+    "uri": "https://meta.icos-cp.eu/collections/0z4bGCZoR-FvlqAQIAeyTb1b"
+  }],
+  "pid": "11676/Zwy3Vk45XdhwcM2gGmo2QuPw",
+  "previousVersion": "https://meta.icos-cp.eu/objects/loCXyssaalv6DPdO6Qdj90qQ",
+  "references": {
+    "authors": [{
+      "name": "The Global Carbon Project",
+      "self": {
+        "comments": [],
+        "uri": "http://meta.icos-cp.eu/resources/organizations/GCP"
+      }
+    }],
+    "citationBibTex": "@misc{https://doi.org/10.18160/gcp-2026,\n  doi = {10.18160/GCP-2026},\n  url = {https://www.icos-cp.eu/GCP/2026},\n  author = {{Global Carbon Project}},\n  keywords = {Data sets, Biogeochemical cycles, processes, and modeling, Troposphere: composition and chemistry},\n  title = {Supplemental data of Global Carbon Budget 2026},\n  publisher = {Global Carbon Project},\n  year = {2026},\n  copyright = {Creative Commons Attribution 4.0 International}\n}",
+    "citationRis": "TY  - DATA\r\nT1  - Supplemental data of Global Carbon Budget 2026\r\nAU  - Global Carbon Project\r\nDO  - 10.18160/GCP-2026\r\nUR  - https://www.icos-cp.eu/GCP/2026\r\nAB  - Supplement containing data related to the 2025 Global Carbon Budget from the Global Carbon Project. \nReference of the full Global Carbon Budget 2025: Friedlingstein et al., 202x: Global Carbon Budget 2026, Earth Syst. Sci. Data, xx, xxxx–xxxx,  https://doi.org/10.5194/essd-xxx-xxxx-202x.\n\nFurther information is available on: http://www.globalcarbonproject.org/carbonbudget. \n\n- File Global_Carbon_Budget_2026v1.0.xlsx includes the following: \n1. Summary \n2. Global Carbon Budget \n3. Historical Budget. \n4. Fossil fuel emissions by category. \n5. Land-use change emissions \n6. Ocean Sink \n7. Terrestrial sink \n8. Cement Carbonation Sink. \n\n- File National_Fossil_Carbon_Emissions_2026v1.0.xlsx includes the following: \n1. Summary \n2. Territorial emissions \n3. Consumption emissions \n4. Emissions transfers \n5. Regions. \n\n- National_LandUseChange_Emissions_2026v1.0.xlsx contains the following: \n1. Summary. \n2. BLUE. \n3. OSCAR. \n4. LUCE.\n\nPlease cite as:\nFriedlingstein, P., O'Sullivan, M., Andrew, R.M., Hauck, J., Jones, M.W., Landschützer, P., Le Quéré, C., Li, H., Luijkx, I.T., Olsen, A., Peters, G.P., Peters, W., Pongratz, J., Schwingshackl, C., Sitch, S., Canadell, J.G., Ciais, P., Aas, K., Alin, S.R., Arora, V., Bates, N.R., Bedard, K., Martin Belda, D., Bellouin, N., Benoit-Cattin, A., Berghoff, C.F., Berthet, S., Bopp, L., Brasika, I.B.M., Burke, E., Casse, L., Chamberlain, M.A., Chevallier, F., Chini , L.P. , Cronin, M., Curless, S.E., DeVries, T., Ehmen, T., Enright, M.P., Enyo, K., Erb, M., Evans, W., Fay, A.R., Felzer, B., Ford, D.J., Foster, A., Fransner, F., Fransson, A., Friedman, A., Gasser, T., Gehlen, M., Gkritzalis, T., Grassi, G., Gregor, L., Gruber, N., Gürses, Ö., Hao, W., Harrington, K., Heinke, J., Hurtt, G.C., Ilyina, T., Ito, A., Jacobson, A.R., Jain, A.K., Janardanan, R.R., Jarníková, T., Jersild, A., Jiang, F., Jin, Z., Kamb, L., Kato, E., Keeling, R.F., Klein Goldewijk, K., Knauer, J., Korsbakken, J.I., Kunimitsu, T., Lan, X., Lapin , V., Lauvset, S.K., Le Chevère, S., Lee, W., Liao, E., Liu, J., Liu, Z., Luyssaert, S., Ma, L., Maity, S., Marland, G., McGuire, P.C., Metzl, N., Mignot, J., Monacci, N.M.,  Morgan, E.J., Müller, J.D., Munro, D.R., Muramatsu, M., Nakaoka, S., Neill, C., Nützel, T., Olivier, L., Osborn, T., Padín, X.A. , Palmer, P.I., Pandey, S., Pierrot, D., Poulter , B., Qin, Z., Qiu, Y., Rehder, G., Resplandy, L., Rödenbeck, C., Roobaert, A., Rosan, T.M., Rossi, S., Schwinger, J., Seeberg, G., Séférian, R., Shadwick, E.H., Skjelvan, I., Slominska-Durdasiak, K., Smallman, T.Luke, Sreeush, M.G, Sun, Q., Sutton, A.J., Sweeney, C., Takao, S., Tatebe, H., Terhaar, J., Tian, H., Tilbrook, B., Toyoda, T., Triñanes, J.A., Tubiello, F., van der Werf, G.R., van der Woude, van de Velde, S.J., A., Walker, A.P., Wanninkhof, R., Yang, X., Yuan, W., Yue, X., Zeng, J., Zheng, N., and Zheng, B. :\nSupplemental data of the Global Carbon Budget 2026, ICOS-ERIC Carbon Portal [data set], https://doi.org/XXX/GCP-2026, 2026.\r\nKW  - Data sets\r\nKW  - Biogeochemical cycles, processes, and modeling\r\nKW  - Troposphere: composition and chemistry\r\nPY  - 2026\r\nPB  - Global Carbon Project\r\nER  -",
+    "citationString": "Global Carbon Project, 2025. Supplemental data of Global Carbon Budget 2026. https://doi.org/10.18160/GCP-2026",
+    "doi": {
+      "contributors": [{
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Friedlingstein",
+        "givenName": "Pierre",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0003-3309-4739",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Matthew W.",
+        "givenName": "Jones",
+        "nameIdentifiers": [],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "O'Sullivan",
+        "givenName": "Michael",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0002-6278-3392",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Andrew",
+        "givenName": "Robbie",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0001-8590-6431",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Bakker",
+        "givenName": "Dorothee",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0001-9234-5337",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Hauck",
+        "givenName": "Judith",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0003-4723-9652",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Le Quéré",
+        "givenName": "Corinne",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0003-2319-0452",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Peters",
+        "givenName": "Glen",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0001-7889-8568",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Peters",
+        "givenName": "Wouter",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0001-8166-2070",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Pongratz",
+        "givenName": "Julia",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0003-0372-3960",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Sitch",
+        "givenName": "Stephen",
+        "nameIdentifiers": [],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Canadell",
+        "givenName": "Josep",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0002-8788-3218",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Ciais",
+        "givenName": "Philippe",
+        "nameIdentifiers": [],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Jackson",
+        "givenName": "Robert",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0001-8846-7147",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Alin",
+        "givenName": "Simone R.",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0002-8283-1910",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Anthoni",
+        "givenName": "Peter",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0001-5459-6506",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Bates",
+        "givenName": "Nicolas R.",
+        "nameIdentifiers": [],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Becker",
+        "givenName": "Meike",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0001-7650-0923",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Bellouin",
+        "givenName": "Nicolas",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0003-2109-9559",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Bopp",
+        "givenName": "Laurent",
+        "nameIdentifiers": [],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Chau",
+        "givenName": "Thi T.T.",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0003-0102-7427",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Chevallier",
+        "givenName": "Frédéric",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0002-4327-3813",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Chini",
+        "givenName": "Louise",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0002-9070-3505",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Cronin",
+        "givenName": "Margot",
+        "nameIdentifiers": [],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Currie",
+        "givenName": "Kim I.",
+        "nameIdentifiers": [],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Decharme",
+        "givenName": "Bertrand",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0002-8661-1464",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Djeutchouang",
+        "givenName": "Laique",
+        "nameIdentifiers": [],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Evans",
+        "givenName": "Wiley",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0002-5450-0903",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Feely",
+        "givenName": "Richard A.",
+        "nameIdentifiers": [],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Feng",
+        "givenName": "Liang",
+        "nameIdentifiers": [],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Gasser",
+        "givenName": "Thomas",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0003-4882-2647",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Gilfillan",
+        "givenName": "Dennis",
+        "nameIdentifiers": [],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Gkritzalis",
+        "givenName": "Thanos",
+        "nameIdentifiers": [],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Grassi",
+        "givenName": "Giacomo",
+        "nameIdentifiers": [],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Gregor",
+        "givenName": "Luke",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0001-6071-1857",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Gruber",
+        "givenName": "Nicolas",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0002-2085-2310",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Gürses",
+        "givenName": "Özgür",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0002-0646-5760",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Harris",
+        "givenName": "Ian",
+        "nameIdentifiers": [],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Harris",
+        "givenName": "Ian",
+        "nameIdentifiers": [],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Houghton",
+        "givenName": "Richard",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0002-3298-7028",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Hurtt",
+        "givenName": "George",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0001-7278-202X",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Ilyina",
+        "givenName": "Tatiana",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0002-3475-4842",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Luijkx",
+        "givenName": "Ingrid",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0002-3990-6737",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Jain",
+        "givenName": "Atul K.",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0002-4051-3228",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Jones",
+        "givenName": "Steve D.",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0003-0522-9851",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Kato",
+        "givenName": "Etsushi",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0001-8814-804X",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Kennedy",
+        "givenName": "Daniel",
+        "nameIdentifiers": [],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Klein Goldewijk",
+        "givenName": "Kees",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0003-2714-7507",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Knauer",
+        "givenName": "Jürgen",
+        "nameIdentifiers": [],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Korsbakken",
+        "givenName": "Jan Ivar",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0002-2939-9778",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Körtzinger",
+        "givenName": "Arne",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0002-8181-3593",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Landschützer",
+        "givenName": "Peter",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0002-7398-3293",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Lauvset",
+        "givenName": "Siv",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0001-8498-4067",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Lefèvre",
+        "givenName": "Nathalie",
+        "nameIdentifiers": [],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Lienert",
+        "givenName": "Sebastian",
+        "nameIdentifiers": [],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Liu",
+        "givenName": "Junjie",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0002-7184-6594",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Marland",
+        "givenName": "Gregg",
+        "nameIdentifiers": [],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "McGuire",
+        "givenName": "Patrick",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0001-6592-4966",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Melton",
+        "givenName": "Joe",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0002-9414-064X",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Munro",
+        "givenName": "David",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0002-1373-7402",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Nabel",
+        "givenName": "Julia",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0002-8122-5206",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Nakaoka",
+        "givenName": "Shin-ichiro",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0002-3870-1721",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Nakaoka",
+        "givenName": "Shin-Ichiro",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0002-3870-1721",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Niwa",
+        "givenName": "Yosuke",
+        "nameIdentifiers": [],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Ono",
+        "givenName": "Tsuneo",
+        "nameIdentifiers": [],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Pierrot",
+        "givenName": "Denis",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0002-0374-3825",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Poulter",
+        "givenName": "Benjamin",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0002-9493-8600",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Rehder",
+        "givenName": "Gregor",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0002-0597-9989",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Resplandy",
+        "givenName": "Laure",
+        "nameIdentifiers": [],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Robertson",
+        "givenName": "Eddy",
+        "nameIdentifiers": [],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Rödenbeck",
+        "givenName": "Christian",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0001-6011-6249",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Rosan",
+        "givenName": "Thais",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0003-0155-1739",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Schwinger",
+        "givenName": "Jörg",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0002-7525-6882",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Séférian",
+        "givenName": "Roland",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0002-2571-2114",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Sutton",
+        "givenName": "Adrienne J.",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0002-7414-7035",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Sweeney",
+        "givenName": "Colm",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0002-4517-0797",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Tanhua",
+        "givenName": "Toste",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0002-0313-2557",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Tans",
+        "givenName": "Pieter",
+        "nameIdentifiers": [],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Tian",
+        "givenName": "Hanqin",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0002-1806-4091",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Tilbrook",
+        "givenName": "Toste",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0001-9385-3827",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Tubiello",
+        "givenName": "Francesco",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0003-4617-4690",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "van der Werf",
+        "givenName": "Guido",
+        "nameIdentifiers": [],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Vuichard",
+        "givenName": "Nicolas",
+        "nameIdentifiers": [],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Wada",
+        "givenName": "Chisato",
+        "nameIdentifiers": [],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Wanninkhof",
+        "givenName": "Rik",
+        "nameIdentifiers": [],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Watson",
+        "givenName": "Andrew",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0002-9654-8147",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Wiltshire",
+        "givenName": "Andrew",
+        "nameIdentifiers": [],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Wanninkhof",
+        "givenName": "Rik",
+        "nameIdentifiers": [],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Yuan",
+        "givenName": "Wenping",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0001-5602-7956",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Yue",
+        "givenName": "Chao",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0003-0026-237X",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Yue",
+        "givenName": "Xu",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0002-8861-8192",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Zaehle",
+        "givenName": "Sönke",
+        "nameIdentifiers": [{
+          "nameIdentifier": "0000-0001-5602-7956",
+          "nameIdentifierScheme": "ORCID",
+          "schemeUri": "http://orcid.org/"
+        }],
+        "nameType": "Personal"
+      }, {
+        "affiliation": [],
+        "contributorType": "ContactPerson",
+        "familyName": "Zend",
+        "givenName": "Jiye",
+        "nameIdentifiers": [],
+        "nameType": "Personal"
+      }],
+      "creators": [{
+        "affiliation": [],
+        "name": "Global Carbon Project",
+        "nameIdentifiers": [],
+        "nameType": "Organizational"
+      }],
+      "dates": [{
+        "date": "2025-11-13",
+        "dateType": "Issued"
+      }, {
+        "date": "2026-01-15",
+        "dateType": "Updated"
+      }],
+      "descriptions": [{
+        "description": "Supplement containing data related to the 2025 Global Carbon Budget from the Global Carbon Project. \nReference of the full Global Carbon Budget 2025: Friedlingstein et al., 202x: Global Carbon Budget 2026, Earth Syst. Sci. Data, xx, xxxx–xxxx,  https://doi.org/10.5194/essd-xxx-xxxx-202x.\n\nFurther information is available on: http://www.globalcarbonproject.org/carbonbudget. \n\n- File Global_Carbon_Budget_2026v1.0.xlsx includes the following: \n1. Summary \n2. Global Carbon Budget \n3. Historical Budget. \n4. Fossil fuel emissions by category. \n5. Land-use change emissions \n6. Ocean Sink \n7. Terrestrial sink \n8. Cement Carbonation Sink. \n\n- File National_Fossil_Carbon_Emissions_2026v1.0.xlsx includes the following: \n1. Summary \n2. Territorial emissions \n3. Consumption emissions \n4. Emissions transfers \n5. Regions. \n\n- National_LandUseChange_Emissions_2026v1.0.xlsx contains the following: \n1. Summary. \n2. BLUE. \n3. OSCAR. \n4. LUCE.\n\nPlease cite as:\nFriedlingstein, P., O'Sullivan, M., Andrew, R.M., Hauck, J., Jones, M.W., Landschützer, P., Le Quéré, C., Li, H., Luijkx, I.T., Olsen, A., Peters, G.P., Peters, W., Pongratz, J., Schwingshackl, C., Sitch, S., Canadell, J.G., Ciais, P., Aas, K., Alin, S.R., Arora, V., Bates, N.R., Bedard, K., Martin Belda, D., Bellouin, N., Benoit-Cattin, A., Berghoff, C.F., Berthet, S., Bopp, L., Brasika, I.B.M., Burke, E., Casse, L., Chamberlain, M.A., Chevallier, F., Chini , L.P. , Cronin, M., Curless, S.E., DeVries, T., Ehmen, T., Enright, M.P., Enyo, K., Erb, M., Evans, W., Fay, A.R., Felzer, B., Ford, D.J., Foster, A., Fransner, F., Fransson, A., Friedman, A., Gasser, T., Gehlen, M., Gkritzalis, T., Grassi, G., Gregor, L., Gruber, N., Gürses, Ö., Hao, W., Harrington, K., Heinke, J., Hurtt, G.C., Ilyina, T., Ito, A., Jacobson, A.R., Jain, A.K., Janardanan, R.R., Jarníková, T., Jersild, A., Jiang, F., Jin, Z., Kamb, L., Kato, E., Keeling, R.F., Klein Goldewijk, K., Knauer, J., Korsbakken, J.I., Kunimitsu, T., Lan, X., Lapin , V., Lauvset, S.K., Le Chevère, S., Lee, W., Liao, E., Liu, J., Liu, Z., Luyssaert, S., Ma, L., Maity, S., Marland, G., McGuire, P.C., Metzl, N., Mignot, J., Monacci, N.M.,  Morgan, E.J., Müller, J.D., Munro, D.R., Muramatsu, M., Nakaoka, S., Neill, C., Nützel, T., Olivier, L., Osborn, T., Padín, X.A. , Palmer, P.I., Pandey, S., Pierrot, D., Poulter , B., Qin, Z., Qiu, Y., Rehder, G., Resplandy, L., Rödenbeck, C., Roobaert, A., Rosan, T.M., Rossi, S., Schwinger, J., Seeberg, G., Séférian, R., Shadwick, E.H., Skjelvan, I., Slominska-Durdasiak, K., Smallman, T.Luke, Sreeush, M.G, Sun, Q., Sutton, A.J., Sweeney, C., Takao, S., Tatebe, H., Terhaar, J., Tian, H., Tilbrook, B., Toyoda, T., Triñanes, J.A., Tubiello, F., van der Werf, G.R., van der Woude, van de Velde, S.J., A., Walker, A.P., Wanninkhof, R., Yang, X., Yuan, W., Yue, X., Zeng, J., Zheng, N., and Zheng, B. :\nSupplemental data of the Global Carbon Budget 2026, ICOS-ERIC Carbon Portal [data set], https://doi.org/XXX/GCP-2026, 2026.",
+        "descriptionType": "Abstract"
+      }],
+      "doi": "10.18160/GCP-2026",
+      "formats": ["MS Excel"],
+      "fundingReferences": [],
+      "geoLocations": [{
+        "geoLocationBox": {
+          "eastBoundLongitude": 180.0,
+          "northBoundLatitude": 90.0,
+          "southBoundLatitude": -90.0,
+          "westBoundLongitude": -180.0
+        }
+      }],
+      "publicationYear": 2026,
+      "publisher": "Global Carbon Project",
+      "relatedIdentifiers": [],
+      "rightsList": [{
+        "lang": "eng",
+        "rights": "Creative Commons Attribution 4.0 International",
+        "rightsIdentifier": "cc-by-4.0",
+        "rightsIdentifierScheme": "SPDX",
+        "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+        "schemeUri": "https://spdx.org/licenses/"
+      }],
+      "state": "findable",
+      "subjects": [{
+        "subject": "Data sets"
+      }, {
+        "subject": "Biogeochemical cycles, processes, and modeling"
+      }, {
+        "subject": "Troposphere: composition and chemistry"
+      }],
+      "titles": [{
+        "title": "Supplemental data of Global Carbon Budget 2026"
+      }],
+      "types": {
+        "resourceType": "Excel files",
+        "resourceTypeGeneral": "Dataset"
+      },
+      "url": "https://www.icos-cp.eu/GCP/2026",
+      "version": "1.1"
+    },
+    "keywords": ["ATMOSPHERIC CARBON DIOXIDE", "CARBON CYCLE/CARBON BUDGET MODELS", "EMISSIONS"],
+    "licence": {
+      "baseLicence": "https://creativecommons.org/licenses/by/4.0",
+      "name": "ICOS CCBY4 Data Licence",
+      "url": "http://meta.icos-cp.eu/ontologies/cpmeta/icosLicence",
+      "webpage": "https://data.icos-cp.eu/licence"
+    },
+    "temporalCoverageDisplay": "1850–2025",
+    "title": "Supplemental data of the Global Carbon Project 2026: National Fossil Carbon Emissions 2026 v0.1"
+  },
+  "size": 755277,
+  "specificInfo": {
+    "description": "Data supplement for Friedlingstein et al., 2026: Global Carbon Budget 2026, Earth Syst. Sci. Data, xx, xxxx–xxxx, https://doi.org/10.5194/essd-xx-xxxx-2026.\nFurther information is available on: http://www.globalcarbonproject.org/carbonbudget. This file National_Fossil_Carbon_Emissions_2026_v0.1.xlsx includes the following: \n1. Summary \n2. Territorial emissions \n3. Consumption emissions \n4. Emissions transfers \n5. Regions.",
+    "productionInfo": {
+      "contributors": [],
+      "creator": {
+        "name": "The Global Carbon Project",
+        "self": {
+          "comments": [],
+          "uri": "http://meta.icos-cp.eu/resources/organizations/GCP"
+        }
+      },
+      "dateTime": "2026-10-30T12:19:00Z",
+      "host": {
+        "name": "The Global Carbon Project",
+        "self": {
+          "comments": [],
+          "uri": "http://meta.icos-cp.eu/resources/organizations/GCP"
+        }
+      },
+      "sources": []
+    },
+    "spatial": {
+      "_type": "LatLonBox",
+      "geo": {
+        "geometry": {
+          "coordinates": [[[-180.0, -90.0], [-180.0, 90.0], [180.0, 90.0], [180.0, -90.0], [-180.0, -90.0]]],
+          "type": "Polygon"
+        },
+        "properties": {
+          "label": "Global lat/lon box"
+        },
+        "type": "Feature"
+      },
+      "label": "Global lat/lon box",
+      "max": {
+        "lat": 90.0,
+        "lon": 180.0
+      },
+      "min": {
+        "lat": -90.0,
+        "lon": -180.0
+      },
+      "uri": "http://meta.icos-cp.eu/resources/latlonboxes/globalLatLonBox"
+    },
+    "temporal": {
+      "interval": {
+        "start": "1850-01-01T00:00:00Z",
+        "stop": "2026-01-01T00:00:00Z"
+      },
+      "resolution": "1 year"
+    },
+    "title": "Supplemental data of the Global Carbon Project 2026: National Fossil Carbon Emissions 2026 v0.1"
+  },
+  "specification": {
+    "dataLevel": 3,
+    "documentation": [],
+    "encoding": {
+      "comments": [],
+      "label": "plain file",
+      "uri": "http://meta.icos-cp.eu/ontologies/cpmeta/plainFileEncoding"
+    },
+    "format": {
+      "self": {
+        "comments": [],
+        "label": "Microsoft Excel (of unspecified structure)",
+        "uri": "http://meta.icos-cp.eu/ontologies/cpmeta/excel"
+      },
+      "uri": "http://meta.icos-cp.eu/ontologies/cpmeta/excel"
+    },
+    "project": {
+      "self": {
+        "comments": ["Global Carbon Project"],
+        "label": "GCP",
+        "uri": "http://meta.icos-cp.eu/resources/projects/gcp"
+      }
+    },
+    "self": {
+      "comments": [],
+      "label": "Global Carbon Project budget result file",
+      "uri": "http://meta.icos-cp.eu/resources/cpmeta/GCP_BudgetResult"
+    },
+    "specificDatasetType": "SpatioTemporal",
+    "theme": {
+      "icon": "https://static.icos-cp.eu/images/themes/oth.svg",
+      "markerIcon": "https://static.icos-cp.eu/share/stations/icons/other.svg",
+      "self": {
+        "comments": [],
+        "label": "Mixed-theme data",
+        "uri": "http://meta.icos-cp.eu/resources/themes/other"
+      }
+    }
+  },
+  "submission": {
+    "start": "2026-11-07T10:26:47.759684450Z",
+    "stop": "2026-11-10T00:01:00Z",
+    "submitter": {
+      "name": "Carbon Portal",
+      "self": {
+        "comments": [],
+        "label": "CP",
+        "uri": "http://meta.icos-cp.eu/resources/organizations/CP"
+      }
+    }
+  }
+}

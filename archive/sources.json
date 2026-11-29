@@ -1,0 +1,59 @@
+{
+  "retrieved": "2026-11-29",
+  "sources": [
+    {
+      "file": "gcb/National_Fossil_Carbon_Emissions_2026_v0.1.xlsx",
+      "url": "https://globalcarbonbudget.org/download/3703/?tmstv=1793961822",
+      "bytes": 755277,
+      "sha256": "670cb7564e395dd87070cda01a6a3642e3f0adf222bed98b1978a50a4741bc79"
+    },
+    {
+      "file": "gcb/GCB2026v11_MtCO2_flat.csv",
+      "url": "https://zenodo.org/api/records/23667912/files/GCB2026v11_MtCO2_flat.csv/content",
+      "bytes": 3238479,
+      "sha256": "51981027f2de992ed824c21f40a93784dc618db9348755d0c6e67441c921d30a"
+    },
+    {
+      "file": "gcb/GCB2026v11_MtCO2_flat_metadata.json",
+      "url": "https://zenodo.org/api/records/23667912/files/GCB2026v11_MtCO2_flat_metadata.json/content",
+      "bytes": 3784,
+      "sha256": "52551e94ee91b42048929affe56d4abf204ccfd091fac1e33cafbd7d8a2b78ca"
+    },
+    {
+      "file": "gcb/zenodo-record-23667912.json",
+      "url": "https://zenodo.org/api/records/23667912",
+      "bytes": 7977,
+      "sha256": "0a219205e894708fff84645db2c82606e35ee604cbc19bcd808c6ec258160610"
+    },
+    {
+      "file": "gcb/icos-object-Zwy3Vk45XdhwcM2gGmo2QuPw.json",
+      "url": "https://meta.icos-cp.eu/objects/Zwy3Vk45XdhwcM2gGmo2QuPw",
+      "bytes": 42149,
+      "sha256": "ff62f52ed202fe3b220b2e484390459c808bfac4a15f547222daa3058bd7ecb6"
+    },
+    {
+      "file": "gcb/gcb-data-hub-2026.html",
+      "url": "https://globalcarbonbudget.org/data-hub/the-latest-gcb-data-2026/",
+      "bytes": 48265,
+      "sha256": "506575730a9424c5487e71375da81cbce57c2de889d26e9bfcd3e4b3e6e866f3"
+    },
+    {
+      "file": "edgar/EDGAR_2026_GHG_booklet_2026.xlsx",
+      "url": "https://edgar.jrc.ec.europa.eu/booklet/EDGAR_2026_GHG_booklet_2026.xlsx",
+      "bytes": 4767596,
+      "sha256": "bb77a0da5735925b3a6a64be63dade9e71b57174d5ec6c7eff872274df00f88c"
+    },
+    {
+      "file": "edgar/edgar-report_2026.html",
+      "url": "https://edgar.jrc.ec.europa.eu/report_2026",
+      "bytes": 250897,
+      "sha256": "ca57029ec212aef8ef53a6e2f90951b14c6b7e5e06c6be5bcb1a2a5847fa9367"
+    },
+    {
+      "file": "edgar/edgar-dataset_ghg2026.html",
+      "url": "https://edgar.jrc.ec.europa.eu/dataset_ghg2026",
+      "bytes": 205825,
+      "sha256": "66c0448c2930a3fdde34d3c15cfaa5af5b5b526e7098eea9d681cbea89487a3c"
+    }
+  ]
+}
