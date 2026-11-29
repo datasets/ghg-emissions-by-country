@@ -2,7 +2,7 @@
 
 Claims (README "What stands out", and PACK.md):
 
-- World fossil CO2 2025: 38,995 MtCO2, +9.9% on 2015 (35,486). It fell year-on-year only in 2020 after 2015; 2025 is the highest year in the series (1850-2025).
+- GCB-estimated world fossil CO2, 2025: 38,995 MtCO2, +9.9% on 2015 (35,486). It fell year-on-year only in 2020 after 2015; 2025 is the highest year in the series (1850-2025).
 - 2015 to 2025, territorial: China +24.9% to 12,417 MtCO2, share of world 28.0% to 31.8%; India +43.6% to 3,203; US -6.2% to 5,036; EU27 -22.0% to 2,405.
 - 2024 consumption vs territorial: EU27 3,261 vs 2,412 (+35.2%); US +10.9%; China -12.2%.
 - PACK only: EDGAR world methane 7,197 Mt CO2e (1990) to 9,547 (2025), +32.7%.
