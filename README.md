@@ -1,3 +1,7 @@
+Separate annual tables for fossil CO2 from Global Carbon Budget 2026 and methane, nitrous oxide and fluorinated gases from EDGAR 2026. Territorial fossil CO2 spans 1850–2025; other gases span 1970–2025. Land-use change excluded; definitions and units differ.
+
+## Coverage and sources
+
 Greenhouse gas emissions by country and year from the two main open global sources, kept as separate tables because they measure different things. The Global Carbon Budget 2026 gives fossil carbon dioxide (CO2) for 219 source-defined country and territory entries from 1850 to 2025, both where it is emitted (territorial) and, from 1990, where the goods and services it went into are consumed. EDGAR 2026, from the European Commission's Joint Research Centre, gives the other greenhouse gases (methane, nitrous oxide and fluorinated gases) for 208 source-defined country and territory entries from 1970 to 2025, in CO2-equivalent. Neither table includes land-use change (deforestation and other land use, land-use change and forestry, LULUCF).
 
 This complements the older core dataset [co2-fossil-by-nation](https://datahub.io/core/co2-fossil-by-nation), whose main CDIAC-FF table covers 1751-2020 in thousand tonnes of carbon. This dataset uses the 2026 releases and extends to 2025, with fossil CO2 in million tonnes of CO2 and a separate non-CO2 table in million tonnes of CO2-equivalent. It also includes consumption-based fossil CO2 estimates.

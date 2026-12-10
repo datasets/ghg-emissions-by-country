@@ -1,7 +1,7 @@
 {
   "name": "ghg-emissions-by-country",
-  "title": "Greenhouse Gas and Fossil CO2 Emissions by Country (Global Carbon Budget 2026 and EDGAR 2026)",
-  "description": "Annual greenhouse gas emissions by country from two sources, kept as separate tables with their own definitions. (1) Global Carbon Budget 2026 national fossil CO2 emissions in million tonnes of CO2 (MtCO2): territorial emissions 1850-2025 for 219 country and territory entries plus the world, the EU27 and international aviation and shipping, and consumption-based emissions and transfers 1990-2024 for 119 countries and the EU27, and 2003-2024 for Norway. Fossil fuels and cement only; land-use change (LULUCF) excluded. (2) EDGAR_2026_GHG (European Commission, JRC) methane (CH4), nitrous oxide (N2O) and fluorinated gases (F-gases) for 208 country and territory entries (a few combined, such as France and Monaco) plus the world, the EU27 and international aviation and shipping, 1970-2025, in million tonnes of CO2-equivalent using 100-year global warming potentials from the IPCC Fifth Assessment Report (AR5); LULUCF excluded. EDGAR's CO2 is not included because its fuel-combustion part (IEA-EDGAR CO2) is licensed CC BY-NC-ND 4.0. Replaces nothing: the older core dataset co2-fossil-by-nation is CDIAC-FF data covering 1751-2020.",
+  "title": "Fossil CO2 and Other Greenhouse Gas Emissions by Country",
+  "description": "Separate annual tables for fossil CO2 from Global Carbon Budget 2026 and methane, nitrous oxide and fluorinated gases from EDGAR 2026. Territorial fossil CO2 spans 1850–2025; other gases span 1970–2025. Land-use change excluded; definitions and units differ.",
   "status": "structured",
   "licenses": [
     {
