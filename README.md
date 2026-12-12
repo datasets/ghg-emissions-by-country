@@ -1,4 +1,4 @@
-Separate annual tables for fossil CO2 from Global Carbon Budget 2026 and methane, nitrous oxide and fluorinated gases from EDGAR 2026. Territorial fossil CO2 spans 1850–2025; other gases span 1970–2025. Land-use change excluded; definitions and units differ.
+World fossil CO2 emissions reached a record 39 billion tonnes in 2025, 10% more than in 2015, the year of the Paris Agreement. Annual emissions for about 200 countries: fossil CO2 since 1850 from the Global Carbon Budget, and methane, nitrous oxide and fluorinated gases since 1970 from EDGAR.
 
 ## Coverage and sources
 

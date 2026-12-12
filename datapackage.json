@@ -1,7 +1,7 @@
 {
   "name": "ghg-emissions-by-country",
   "title": "Fossil CO2 and Other Greenhouse Gas Emissions by Country",
-  "description": "Separate annual tables for fossil CO2 from Global Carbon Budget 2026 and methane, nitrous oxide and fluorinated gases from EDGAR 2026. Territorial fossil CO2 spans 1850–2025; other gases span 1970–2025. Land-use change excluded; definitions and units differ.",
+  "description": "World fossil CO2 emissions reached a record 39 billion tonnes in 2025, 10% more than in 2015, the year of the Paris Agreement. Annual emissions for about 200 countries: fossil CO2 since 1850 from the Global Carbon Budget, and methane, nitrous oxide and fluorinated gases since 1970 from EDGAR.",
   "status": "structured",
   "licenses": [
     {
@@ -76,28 +76,93 @@
   "views": [
     {
       "name": "fossil-co2-top-emitters",
-      "title": "Territorial fossil CO2 emissions, China, US, EU27, India, 1950-2025 (MtCO2, Global Carbon Budget 2026)",
-      "resources": ["gcb-fossil-co2"],
+      "title": "China now emits more fossil CO2 than the US and the EU combined",
+      "resources": [
+        "gcb-fossil-co2"
+      ],
       "specType": "vega-lite",
       "spec": {
         "width": "container",
         "height": 340,
         "transform": [
-          { "filter": { "field": "country", "oneOf": ["China", "USA", "EU27", "India"] } },
-          { "filter": "datum.year >= 1950" }
+          {
+            "filter": {
+              "field": "country",
+              "oneOf": [
+                "China",
+                "USA",
+                "EU27",
+                "India"
+              ]
+            }
+          },
+          {
+            "filter": "datum.year >= 1950"
+          }
         ],
-        "mark": { "type": "line", "strokeWidth": 1.5 },
+        "mark": {
+          "type": "line",
+          "strokeWidth": 1.5
+        },
         "encoding": {
-          "x": { "field": "year", "type": "quantitative", "axis": { "title": null, "format": "d" } },
-          "y": { "field": "territorial_mtco2", "type": "quantitative", "axis": { "title": "Million tonnes of CO2" } },
-          "color": { "field": "country", "type": "nominal", "title": null, "sort": ["China", "USA", "India", "EU27"] },
+          "x": {
+            "field": "year",
+            "type": "quantitative",
+            "axis": {
+              "title": null,
+              "format": "d"
+            },
+            "scale": {
+              "domain": [
+                1950,
+                2025
+              ]
+            }
+          },
+          "y": {
+            "field": "territorial_mtco2",
+            "type": "quantitative",
+            "axis": {
+              "title": "Million tonnes of CO2"
+            }
+          },
+          "color": {
+            "field": "country",
+            "type": "nominal",
+            "title": null,
+            "sort": [
+              "China",
+              "USA",
+              "India",
+              "EU27"
+            ],
+            "legend": {
+              "orient": "top-left",
+              "title": null
+            }
+          },
           "tooltip": [
-            { "field": "country", "type": "nominal" },
-            { "field": "year", "type": "quantitative", "format": "d" },
-            { "field": "territorial_mtco2", "type": "quantitative", "format": ",.0f", "title": "MtCO2" }
+            {
+              "field": "country",
+              "type": "nominal",
+              "title": "Country"
+            },
+            {
+              "field": "year",
+              "type": "quantitative",
+              "format": "d",
+              "title": "Year"
+            },
+            {
+              "field": "territorial_mtco2",
+              "type": "quantitative",
+              "format": ",.0f",
+              "title": "Million tonnes CO2"
+            }
           ]
         }
-      }
+      },
+      "description": "Fossil CO2 emitted within each country's borders, million tonnes a year. China overtook the US and EU together in 2011."
     }
   ]
 }
