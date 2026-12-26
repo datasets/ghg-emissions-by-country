@@ -8,7 +8,7 @@ This complements the older core dataset [co2-fossil-by-nation](https://datahub.i
 
 ## What stands out
 
-The GCB estimates world fossil CO2 emissions at 38,995 million tonnes in 2025, 9.9% more than the 35,486 million tonnes of 2015, the year the Paris Agreement was adopted. It dipped only in 2020, the pandemic year, and 2025 is the highest year in the series, which starts in 1850. Over the same ten years China's territorial emissions rose 24.9%, to 12,417 million tonnes, and its share of the world total went from 28.0% to 31.8%. India's rose 43.6%, to 3,203 million tonnes. The US fell 6.2%, to 5,036 million tonnes, and the EU27 fell 22.0%, to 2,405 million tonnes.
+The GCB's country file, used here, puts world fossil CO2 emissions at 38,995 million tonnes in 2025 (its headline figure is lower, about 38.4 billion, because it takes off the CO2 that cement slowly reabsorbs), 9.9% more than the 35,486 million tonnes of 2015, the year the Paris Agreement was adopted. It dipped only in 2020, the pandemic year, and 2025 is the highest year in the series, which starts in 1850. Over the same ten years China's territorial emissions rose 24.9%, to 12,417 million tonnes, and its share of the world total went from 28.0% to 31.8%. India's rose 43.6%, to 3,203 million tonnes. The US fell 6.2%, to 5,036 million tonnes, and the EU27 fell 22.0%, to 2,405 million tonnes.
 
 Where goods are consumed changes the picture. In 2024, the latest year with country-level consumption-based estimates, the EU27's consumption emissions (3,261 million tonnes) were 35.2% higher than its territorial emissions (2,412), and those of the US 10.9% higher; China's were 12.2% lower, because part of what it emits goes into exports.
 
